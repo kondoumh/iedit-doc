@@ -9,7 +9,7 @@
     "gitbook-plugin-expandable-chapters": "^0.2.0"
   },
   "devDependencies": {
-    "honkit": "^6.2.2"
+    "honkit": "^8.1.0"
   },
   "scripts": {
     "serve": "honkit serve",
